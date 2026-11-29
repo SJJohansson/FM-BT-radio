@@ -4501,6 +4501,12 @@
 		(uuid "1960dd2b-72c1-4f25-b299-8e3240e37d60")
 	)
 	(junction
+		(at 49.53 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fdae723-7692-443c-a8d7-6ac15a98d95c")
+	)
+	(junction
 		(at 127 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5919,7 +5925,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 45.72 109.22 90)
+		(at 49.53 105.41 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5930,27 +5936,29 @@
 		(fields_autoplaced yes)
 		(uuid "0969e23c-6331-4daf-b389-a6bc4861688d")
 		(property "Reference" "C6"
-			(at 45.72 101.6 90)
+			(at 53.34 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "47µF"
-			(at 45.72 104.14 90)
+			(at 53.34 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 108.2548 0)
+			(at 48.5648 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,7 +5969,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 109.22 0)
+			(at 49.53 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,7 +5980,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 45.72 109.22 0)
+			(at 49.53 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6481,6 +6489,84 @@
 			(project "epaja projekti"
 				(path "/3e5c196e-29fb-42eb-bc67-3bc00989226a"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 101.6 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2173ac6d-7a10-4ac4-b6ce-56da32c6967c")
+		(property "Reference" "#PWR06"
+			(at 49.53 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 49.53 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a4f24a1-1802-4e75-85ac-331c60a22762")
+		)
+		(instances
+			(project "epaja projekti"
+				(path "/3e5c196e-29fb-42eb-bc67-3bc00989226a"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8771,7 +8857,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 41.91 109.22 90)
+		(at 49.53 109.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8782,7 +8868,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8acfaa7-eb11-49f4-b1d2-3c49a9edbdbd")
 		(property "Reference" "#PWR05"
-			(at 45.72 109.22 0)
+			(at 53.34 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8793,7 +8879,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 38.1 109.2199 90)
+			(at 45.72 109.2199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8804,7 +8890,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 109.22 0)
+			(at 49.53 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8815,7 +8901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 109.22 0)
+			(at 49.53 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8826,7 +8912,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 41.91 109.22 0)
+			(at 49.53 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
